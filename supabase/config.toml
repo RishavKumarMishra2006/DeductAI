@@ -1,0 +1,16 @@
+project_id = "pgryvhdmssykvhrivwtq"
+
+[functions.analyze-image]
+verify_jwt = false
+
+[functions.analyze-text]
+verify_jwt = false
+
+[functions.analyze-audio]
+verify_jwt = false
+
+[functions.analyze-video]
+verify_jwt = false
+
+[functions.analyze-plagiarism]
+verify_jwt = false
